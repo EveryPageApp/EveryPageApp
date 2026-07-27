@@ -45,8 +45,14 @@ never expire, because expiry is a control, not a default.
 
 ## § 03 - Integrations
 
+- [WordPress plugin](https://everypage.co/guides/wordpress-pdf-plugin) - tracked PDF links from the editor
+- [Zapier](https://everypage.co/guides/zapier-pdf-automation) - trigger automations on reads and captured leads
+- [Canva](https://everypage.co/guides/canva-pdf-tracking) - publish designs as tracked PDF links
+- [Google Workspace](https://everypage.co/guides/google-slides-docs-tracking) - track Slides and Docs as PDF links
+- [Browser extension](https://everypage.co/guides/browser-extension) - Chrome and Edge
+
 Hub: [everypage.co/guides/integrations](https://everypage.co/guides/integrations).
-Source for these ships to this org as each store listing is re-published.
+Source for these ships to this account as each store listing is re-published.
 
 ## § 04 - Links
 
